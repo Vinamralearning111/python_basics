@@ -5,6 +5,8 @@
 
 fruits = ["apple", "orange", "banana", "coconut"]
 
+print(len(fruits))
+
 print(fruits[0])
 
 for fruit in fruits:
@@ -35,6 +37,8 @@ print(fruits)
 fruits.sort() # sorts alphabetically
 
 print(fruits)
+
+fruits.pop() # pops the last element
 
 fruits.reverse() # reverses the order
 
