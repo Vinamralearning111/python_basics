@@ -11,7 +11,7 @@ print(help(fruits))
 print(len(fruits))
 # can add but cannot specify
 
-print("apple" in fruits)#cannot iterate inside set as immutable
+print("apple" in fruits)
 fruits.add("pineapple")
 print(fruits)
 fruits.remove("apple")
